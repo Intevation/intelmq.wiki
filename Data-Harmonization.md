@@ -41,7 +41,7 @@ StringLiteral
 ```
 
 ### Events
-![Events EBNF](https://github.com/certtools/intelmq/tree/master/docs/images/Events.png)
+![Events EBNF](https://raw.githubusercontent.com/certtools/intelmq/master/docs/images/Events.png)
 
 ### Event
 ![Event EBNF](https://github.com/certtools/intelmq/tree/master/docs/images/Event.png)
