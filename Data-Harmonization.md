@@ -41,25 +41,25 @@ StringLiteral
 ```
 
 ### Events
-![Events EBNF](../docs/images/Events.png)
+![Events EBNF](../tree/master/docs/images/Events.png)
 
 ### Event
-![Event EBNF](../docs/images/Event.png)
+![Event EBNF](../tree/master/docs/images/Event.png)
 
 ### Field
-![Field EBNF](../docs/images/Field.png)
+![Field EBNF](../tree/master/docs/images/Field.png)
 
 ### Key
-![Key EBNF](../docs/images/Key.png)
+![Key EBNF](../tree/master/docs/images/Key.png)
 
 ### Value
-![Value EBNF](../docs/images/Value.png)
+![Value EBNF](../tree/master/docs/images/Value.png)
 
 ### String Literal
-![String Literal EBNF](../docs/images/StringLiteral.png)
+![String Literal EBNF](../tree/master/docs/images/StringLiteral.png)
 
 ### Number
-![Number EBNF](../docs/images/Number.png)
+![Number EBNF](../tree/master/docs/images/Number.png)
 
 
 
