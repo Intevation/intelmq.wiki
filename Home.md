@@ -52,7 +52,7 @@ See [UserGuide](wiki/User-Guide).
 <a name="dev-guide"></a>
 ## Developers Guide
 
-See [Developers Guide](docs/DevGuide.md).
+See [Developers Guide](wiki/Developers-Guide).
 
 <a name="control-platform"></a>
 ## IntelMQ Manager
@@ -71,7 +71,7 @@ Check the [tool](https://github.com/certtools/intelmq-manager) and manage easily
 ## Data Harmonization
 
 IntelMQ use the Data Harmonization. Check the following 
-[document](docs/DataHarmonization.md).
+[document](wiki/Data-Harmonization).
 
 <a name="licence"></a>
 ## Licence
