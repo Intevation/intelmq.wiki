@@ -46,7 +46,7 @@ It follows the following basic meta-guidelines:
 <a name="how-to-install"></a>
 ## How to Install
 
-See [UserGuide](docs/UserGuide.md).
+See [UserGuide](wiki/UserGuide.md).
 
 
 <a name="dev-guide"></a>
