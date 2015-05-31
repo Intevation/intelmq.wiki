@@ -44,22 +44,22 @@ StringLiteral
 ![Events EBNF](https://raw.githubusercontent.com/certtools/intelmq/master/docs/images/Events.png)
 
 ### Event
-![Event EBNF](https://github.com/certtools/intelmq/tree/master/docs/images/Event.png)
+![Event EBNF](https://raw.githubusercontent.com/certtools/intelmq/master/docs/images/Event.png)
 
 ### Field
-![Field EBNF](https://github.com/certtools/intelmq/tree/master/docs/images/Field.png)
+![Field EBNF](https://raw.githubusercontent.com/certtools/intelmq/master/docs/images/Field.png)
 
 ### Key
-![Key EBNF](https://github.com/certtools/intelmq/tree/master/docs/images/Key.png)
+![Key EBNF](https://raw.githubusercontent.com/certtools/intelmq/master/docs/images/Key.png)
 
 ### Value
-![Value EBNF](https://github.com/certtools/intelmq/tree/master/docs/images/Value.png)
+![Value EBNF](https://raw.githubusercontent.com/certtools/intelmq/master/docs/images/Value.png)
 
 ### String Literal
-![String Literal EBNF](https://github.com/certtools/intelmq/tree/master/docs/images/StringLiteral.png)
+![String Literal EBNF](https://raw.githubusercontent.com/certtools/intelmq/master/docs/images/StringLiteral.png)
 
 ### Number
-![Number EBNF](https://github.com/certtools/intelmq/tree/master/docs/images/Number.png)
+![Number EBNF](https://raw.githubusercontent.com/certtools/intelmq/master/docs/images/Number.png)
 
 
 
