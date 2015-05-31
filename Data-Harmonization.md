@@ -41,25 +41,25 @@ StringLiteral
 ```
 
 ### Events
-![Events EBNF](../tree/master/docs/images/Events.png)
+![Events EBNF](https://github.com/certtools/intelmq/tree/master/docs/images/Events.png)
 
 ### Event
-![Event EBNF](../tree/master/docs/images/Event.png)
+![Event EBNF](https://github.com/certtools/intelmq/tree/master/docs/images/Event.png)
 
 ### Field
-![Field EBNF](../tree/master/docs/images/Field.png)
+![Field EBNF](https://github.com/certtools/intelmq/tree/master/docs/images/Field.png)
 
 ### Key
-![Key EBNF](../tree/master/docs/images/Key.png)
+![Key EBNF](https://github.com/certtools/intelmq/tree/master/docs/images/Key.png)
 
 ### Value
-![Value EBNF](../tree/master/docs/images/Value.png)
+![Value EBNF](https://github.com/certtools/intelmq/tree/master/docs/images/Value.png)
 
 ### String Literal
-![String Literal EBNF](../tree/master/docs/images/StringLiteral.png)
+![String Literal EBNF](https://github.com/certtools/intelmq/tree/master/docs/images/StringLiteral.png)
 
 ### Number
-![Number EBNF](../tree/master/docs/images/Number.png)
+![Number EBNF](https://github.com/certtools/intelmq/tree/master/docs/images/Number.png)
 
 
 
