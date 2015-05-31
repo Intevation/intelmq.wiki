@@ -1,5 +1,3 @@
-# IntelMQ Developer Guide
-
 **Table of Contents**
 
 1. [Code and Repository Rules](#code-and-repository-rules)
