@@ -169,5 +169,5 @@ pip uninstall intelmq
 <a name="faq"></a>
 # Frequently Asked Questions
 
-Consult the [FAQ](FAQ.md)
+Consult the [FAQ](wiki/FAQ)
 if you encountered any problem.
