@@ -1,7 +1,9 @@
 ![IntelMQ](http://s28.postimg.org/r2av18a3x/Logo_Intel_MQ.png)
 
+![Travis-CI Check](https://travis-ci.org/certtools/intelmq.svg)
+
 **IntelMQ** is a solution for CERTs for collecting and processing security 
-feeds, pastebins, tweets using a message queue protocol. 
+feeds, pastebins, tweets and log files using a message queuing protocol. 
 It's a community driven initiative called **IHAP** (Incident Handling 
 Automation Project) which was conceptually designed 
 by European CERTs during several InfoSec events. Its main goal is to 
@@ -46,13 +48,13 @@ It follows the following basic meta-guidelines:
 <a name="how-to-install"></a>
 ## How to Install
 
-See [UserGuide](wiki/User-Guide).
+See [UserGuide](docs/User-Guide.md).
 
 
 <a name="dev-guide"></a>
 ## Developers Guide
 
-See [Developers Guide](wiki/Developers-Guide).
+See [Developers Guide](docs/Developers-Guide.md).
 
 <a name="control-platform"></a>
 ## IntelMQ Manager
@@ -71,7 +73,7 @@ Check the [tool](https://github.com/certtools/intelmq-manager) and manage easily
 ## Data Harmonization
 
 IntelMQ use the Data Harmonization. Check the following 
-[document](wiki/Data-Harmonization).
+[document](docs/Data-Harmonization.md).
 
 <a name="licence"></a>
 ## Licence
