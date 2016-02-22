@@ -48,13 +48,13 @@ It follows the following basic meta-guidelines:
 <a name="how-to-install"></a>
 ## How to Install
 
-See [UserGuide](docs/User-Guide.md).
+See [UserGuide](User-Guide.md).
 
 
 <a name="dev-guide"></a>
 ## Developers Guide
 
-See [Developers Guide](docs/Developers-Guide.md).
+See [Developers Guide](Developers-Guide.md).
 
 <a name="control-platform"></a>
 ## IntelMQ Manager
@@ -73,7 +73,7 @@ Check the [tool](https://github.com/certtools/intelmq-manager) and manage easily
 ## Data Harmonization
 
 IntelMQ use the Data Harmonization. Check the following 
-[document](docs/Data-Harmonization.md).
+[document](Data-Harmonization.md).
 
 <a name="licence"></a>
 ## Licence
