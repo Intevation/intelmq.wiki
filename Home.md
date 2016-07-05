@@ -1,16 +1,23 @@
-Documentation of branches and branch tactics:
+This is www.intevation.de 's repo of
+https://github.com/certtools/intelmq
+to help the development of intelmq
+and repare (public) releases for our customers.
+
+Our aim is to bring all changes upstream if possible.
+
+
+== Documentation of branches and branch tactics
 
 ```master``` should be in sync with upstream certtools/master, whoever sees a difference fast-forwards.
-Based your development branches of ```master```.
+Base your development branches on ```master```.
 
-```release``` should be releasable. So merging in all dev branches that have been tested in ```integrated``` before and are ready for release. And changes from ```master``` disabled or left out that are potentially unstable.
+```release``` should be releasable. So merge in all dev branches that have been tested in ```integrated``` before and are ready for release. Any changes from ```master``` that are potentially unstalble should be disabled or left out.
 
-```integrated``` should integrate all developments (all development branches) on a regular basis (daily if there is progress) and also current with ```master```.
+```integrated``` should integrate all developments (all development branches) on a regular basis (daily if there is progress) and also current from ```master```.
 
 Call your development branch ```dev-XYZ```. 
 Fork it from ```master```, merge to ```integrated``` often (each time you have a development step done
-that will not crash others parts). When tested issue pull request to ```release``` **and** to certtools/master
-if appropriate.
+that will not crash others parts). When the development was tested: issue a pull request to ```release``` **and** (if appropriate) to certtools/master.
 
 
 
