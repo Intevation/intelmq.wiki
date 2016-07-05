@@ -1,4 +1,4 @@
-This is www.intevation.de 's repo of
+This is [Intevation](https://www.intevation.de/index.en.html)'s repo of
 https://github.com/certtools/intelmq
 to help the development of [IntelMQ](https://intelmq.org/)
 and prepare (public) releases for our customers.
