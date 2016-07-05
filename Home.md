@@ -6,7 +6,7 @@ and repare (public) releases for our customers.
 Our aim is to bring all changes upstream if possible.
 
 
-== Documentation of branches and branch tactics
+## Documentation of branches and branch tactics
 
 ```master``` should be in sync with upstream certtools/master, whoever sees a difference fast-forwards.
 Base your development branches on ```master```.
