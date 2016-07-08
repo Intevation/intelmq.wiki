@@ -5,6 +5,9 @@ and prepare (public) releases for our customers.
 
 Our aim is to bring all changes upstream if possible.
 
+It is **strongly preferred** to create issues upstream.
+Only create issues here if they are very specific to Intevation branches.
+
 
 ## Documentation of branches and branch tactics
 
