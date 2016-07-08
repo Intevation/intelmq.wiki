@@ -20,7 +20,8 @@ Base your development branches on ```master```.
 
 Call your development branch ```dev-XYZ```. 
 Fork it from ```master```, merge to ```integrated``` often (each time you have a development step done
-that will not crash others parts). When the development was tested: issue a pull request to ```release``` **and** (if appropriate) to certtools/master.
+that will not crash others parts). It is in the responsibility of the dev-branch owner to keep 
+```integrated``` in good state. When the development was tested: issue a pull request to ```release``` **and** (if appropriate) to certtools/master.
 
 
 
