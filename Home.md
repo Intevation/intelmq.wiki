@@ -24,8 +24,11 @@ merge to ```integrated``` often (each time you have a development step done
 that will not crash others parts). It is in the responsibility of the dev-branch owner to keep 
 ```integrated``` in good state. When the development was tested: issue a pull request to ```release``` **and** (if appropriate) to certtools/master.
 
+### Debian packaging branches
 
+If the changes are relevant to upstream, commit them to ```ubuntu```.
+Pull Requests can be based on this branch.
 
-
-
-
+If the changes are not (yet) relevant to upstream or must not go upstream,
+commit them to ```deb-packaging```.
+Regularly merge```ubuntu``` into ```deb-packaging```.
