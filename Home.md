@@ -33,7 +33,9 @@ If the changes are not (yet) relevant to upstream or must not go upstream,
 commit them to ```deb-packaging```.
 Regularly merge```ubuntu``` into ```deb-packaging```.
 
-### Merging to ```release``` branch
+### Merging to ```release``` branch (**Not used in Practise**)
+
+**This tactic is currently (11/2016) not used. Releases ar build from the ```integrated``` branch**
 
 After successfully testing feature in the ```integrated``` branch they should be merged into the release branch.  It is important to merge the tested version of the relevant dev branches.  So basically two information are needed: which dev branches to merge and what change set.
 
